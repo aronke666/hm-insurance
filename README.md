@@ -12,8 +12,6 @@
 - 基于 RAG 的保险条款智能问答
 - 流式对话与多轮会话记忆
 
-项目源自《LangGraph 多 Agent 搭建企业级 AI 应用》课程的完整实战项目，包含后端 Agent 服务、React 前端界面、RAG 知识库构建脚本、Docker 部署配置以及 30+ 教学 Notebook。
-
 ---
 
 ## 🏗️ 系统架构
@@ -481,8 +479,3 @@ stream = await self.agent.astream_events(_input, config, version="v3")
 
 ---
 
-## 📝 备注
-
-> 本项目为《LangGraph 多 Agent 搭建企业级 AI 应用》课程配套实战项目。部分业务表结构 (policies / claims 等) 为教学扩展预留，当前 Agent 仅实现了 **保险推荐 + RAG 条款问答** 核心路径，**理赔咨询** 和 **人工转接** 为占位节点，可参考已实现模块快速扩展。
-
-**在线文档**: https://my.feishu.cn/wiki/space/7706370713178917923
